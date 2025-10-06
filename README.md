@@ -1,4 +1,4 @@
-# AWS Cognito WhatsApp OTP Authentication System
+# AWS Cognito WhatsApp OTP
 
 A comprehensive, production-ready authentication system that provides multiple ways to implement WhatsApp OTP authentication with AWS Cognito. This project offers isolated, ready-to-use implementations for different authentication scenarios and technology stacks.
 
@@ -20,7 +20,7 @@ This project demonstrates WhatsApp OTP authentication using AWS Cognito with fre
 - **Basic Session Management**: JWT token handling
 
 ### WhatsApp Integration
-- **SendZen API**: WhatsApp Business API for OTP delivery
+- **SendZen API**: [WhatsApp Business API](https://www.sendzen.io/) for OTP delivery
 - **Basic Error Handling**: Simple error handling for API failures
 
 ### Architecture Features
